@@ -1,5 +1,6 @@
 // An association question for the chat's Visualizer: two lists joined by coloured, elastic wires.
-// Usage: <div id="widget"></div><script src="…/fils-a-relier.js"></script><script>fils(V, {"T":…,"Q":[…],"L":[…],"R":[…],"UNIQUE":…})</script>
+// Usage: under <div id="widget"></div>, load this script, then call fils(V, {"T":…,"Q":[…],"L":[…],"R":[…],"UNIQUE":…}).
+// No closing script tag in these comments: the script must still work pasted inline.
 (function(){
 var CSS='#w{position:relative;display:grid;grid-template-columns:minmax(0,1.6fr) 110px minmax(0,1fr);padding:.5rem 0;user-select:none}'
 +'.col{display:flex;flex-direction:column;gap:8px;position:relative;z-index:1;align-self:center}'

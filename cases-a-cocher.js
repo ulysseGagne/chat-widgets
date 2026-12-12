@@ -1,5 +1,6 @@
 // A « cases à cocher » question for the chat's Visualizer: the choices as boxes to tick.
-// Usage: <div id="widget"></div><script src="…/cases-a-cocher.js"></script><script>cases(V, {"T":…,"Q":[…],"R":[…]})</script>
+// Usage: under <div id="widget"></div>, load this script, then call cases(V, {"T":…,"Q":[…],"R":[…]}).
+// No closing script tag in these comments: the script must still work pasted inline.
 (function(){
 var CSS='#v,#q{font-size:14px;line-height:1.55;color:var(--text-primary)}#q{margin:0 0 .75rem}#v{margin:0 0 .9rem;padding-bottom:.6rem;border-bottom:0.5px solid var(--border-strong)}#v:empty{display:none}#q .h{font-weight:500;margin-bottom:.4rem}'
 +'#v p,#q p{margin:.3rem 0}#v ul,#q ul{margin:.2rem 0 .4rem;padding-left:1.3rem}#v b,#q b{font-weight:500}#v pre,#q pre{font-family:var(--font-mono);font-size:13px;line-height:1.45;background:var(--bg-neutral);padding:8px 10px;border-radius:var(--radius);overflow-x:auto;margin:.4rem 0}'
